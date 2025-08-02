@@ -1,0 +1,142 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: var(--font-inter), sans-serif;
+}
+
+@layer base {
+  :root {
+    --background: 220 27% 97%; /* Light grayish blue background */
+    --foreground: 220 15% 25%; /* Dark grayish blue text */
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 15% 25%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 15% 25%;
+
+    --primary: 174 43% 52%; /* Teal (#4DB6AC) - For buttons, interactive elements */
+    --primary-foreground: 0 0% 100%; /* White text on Teal */
+
+    --secondary: 210 40% 90%; /* Lighter grayish blue for secondary elements */
+    --secondary-foreground: 220 15% 25%;
+
+    --muted: 210 40% 92%;
+    --muted-foreground: 220 15% 45%;
+
+    --accent: 174 43% 62%; /* Lighter Teal for hover/focus states on primary elements */
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 174 43% 52%; /* Teal for focus rings */
+
+    --radius: 0.5rem;
+
+    /* Custom variables for number states */
+    --number-available-bg-light: 122 39% 85%; /* Soft Green #C8E6C9 */
+    --number-available-fg-light: 122 30% 25%; /* Darker Green text */
+    --number-processing-bg-light: 36 100% 75%; /* Light Orange #FFCC80 */
+    --number-processing-fg-light: 30 80% 30%; /* Darker Orange text */
+    --number-chosen-bg-light: 0 0% 74%; /* Light Gray #BDBDBD */
+    --number-chosen-fg-light: 0 0% 40%; /* Medium Gray text */
+    --number-selected-bg-light: 174 43% 72%; /* Lighter Teal for selected numbers */
+    --number-selected-fg-light: 0 0% 100%;   /* White text for selected numbers */
+    
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 220 15% 25%;
+    --sidebar-primary: 174 43% 52%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 174 43% 62%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 214.3 31.8% 91.4%;
+    --sidebar-ring: 174 43% 52%;
+
+    /* Nuevas variables de color proporcionadas por el usuario */
+    --color-0: #e0e0e0;
+    --color-1: #3457d5;
+    --color-2: #f1d302;
+    --color-3: #e10600;
+    --color-4: #da70d6;
+    --color-5: #d2691e;
+    --color-6: #40e0d0;
+    --color-7: #32cd32;
+    --color-8: #8b4513;
+    --color-9: #2f2f2f;
+  }
+
+  .dark {
+    --background: 220 15% 10%; /* Dark grayish blue background */
+    --foreground: 210 40% 98%; /* Light text */
+
+    --card: 220 15% 15%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 220 15% 15%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 174 43% 52%; /* Teal */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 15% 20%; /* Darker grayish blue for secondary elements */
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 220 15% 25%;
+    --muted-foreground: 210 40% 60%;
+
+    --accent: 174 43% 42%; /* Darker Teal for hover/focus */
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 217.2 32.6% 27.5%;
+    --input: 217.2 32.6% 27.5%;
+    --ring: 174 43% 52%;
+
+    /* Custom variables for number states - dark theme */
+    --number-available-bg-dark: 122 39% 25%; /* Darker Soft Green */
+    --number-available-fg-dark: 122 39% 85%; /* Lighter Green text */
+    --number-processing-bg-dark: 36 100% 30%; /* Darker Light Orange */
+    --number-processing-fg-dark: 36 100% 75%; /* Lighter Orange text */
+    --number-chosen-bg-dark: 0 0% 30%; /* Darker shade of Gray */
+    --number-chosen-fg-dark: 0 0% 75%; /* Lighter Gray text */
+    --number-selected-bg-dark: 174 43% 32%; /* Darker Teal for selected numbers */
+    --number-selected-fg-dark: 0 0% 100%;  /* White text for selected numbers */
+
+    --sidebar-background: 220 15% 10%;
+    --sidebar-foreground: 210 40% 98%;
+    --sidebar-primary: 174 43% 52%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 174 43% 42%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 217.2 32.6% 27.5%;
+    --sidebar-ring: 174 43% 52%;
+
+    /* Nuevas variables de color proporcionadas por el usuario (versión dark si aplica, por ahora son las mismas) */
+    --color-0: #e0e0e0; /* Ajustar si se necesita una versión dark diferente */
+    --color-1: #3457d5;
+    --color-2: #f1d302;
+    --color-3: #e10600;
+    --color-4: #da70d6;
+    --color-5: #ff8401;
+    --color-6: #40e0d0;
+    --color-7: #32cd32;
+    --color-8: #8b4513;
+    --color-9: #2f2f2f;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
